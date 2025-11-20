@@ -1,4 +1,4 @@
-# About Exif Grabber [ Beta Version ]
+# About Exif Grabber [ Beta Version ] - Python 3 update!
 Exif Grabber is a python tool designed to extract exif data from picture with two methods
 
 # Screenshot
@@ -14,4 +14,7 @@ Screenshot showing a part of it working
 
 ```sh
 $ git clone https://github.com/D4Vinci/Exif-Grabber.git
+$ python -m pip -r requirements.txt
+$ python3 ./Exif-Grabbery.py
+# python or python3 depending on your install.
 ```
